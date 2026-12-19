@@ -6,6 +6,14 @@ An interactive reference for combustion and vapor-generation methods, including 
 
 Open [`index.html`](index.html) in a modern browser. The project is a self-contained HTML page with no build step or external JavaScript dependencies.
 
+## 🚀 Launch Application
+
+[▶️ RUN ]
+
+https://mohamedmahmoudelsayed.github.io/06-combustion-vapor-periodic-table/
+
+Open the interactive application directly in your browser.
+
 ## GitHub Pages
 
 To host the page, open **Settings > Pages**, choose **Deploy from a branch**, select the default branch and `/ (root)`, then save.
